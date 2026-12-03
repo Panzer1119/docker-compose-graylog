@@ -63,7 +63,7 @@ services:
     restart: always
 
   graylog:
-    image: graylog/graylog:6.3@sha256:f6764f035c993692ac310f0b0e86714f56cbee18cbf498dc40d9bbf032b29953
+    image: graylog/graylog:7.0
     container_name: graylog
     env_file:
       - graylog.env
